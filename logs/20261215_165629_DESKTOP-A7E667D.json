@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-15T16:56:29.348560+01:00",
+  "hostname": "DESKTOP-A7E667D",
+  "device": {
+    "os": "Windows",
+    "os_version": "10.0.26300",
+    "release": "11",
+    "architecture": "AMD64",
+    "processor": "Intel64 Family 6 Model 151 Stepping 2, GenuineIntel"
+  },
+  "network": {
+    "public_ip": "2001:1c01:20b:c00:e4f0:b7f7:60b1:fa90",
+    "approx_city": "Utrecht",
+    "approx_region": "Utrecht",
+    "approx_country": "The Netherlands",
+    "isp": "Vodafone Libertel B.V."
+  }
+}
